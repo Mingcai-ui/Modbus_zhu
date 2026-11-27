@@ -1,0 +1,18 @@
+# dot files
+/.vscode/launch.json
+/.settings
+/.eide/log
+/.eide.usr.ctx.json
+
+# project out
+/build
+/bin
+/obj
+/out
+
+# 工作区记忆与参考实现（本地保留，不入版本库）
+/.workbuddy/
+
+# eide template
+*.ept
+*.eide-template
