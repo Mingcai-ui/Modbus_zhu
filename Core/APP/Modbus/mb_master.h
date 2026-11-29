@@ -5,7 +5,7 @@
 #include <stdint.h>
 
 
-#define MB_MAX_REG          8
+#define MB_MAX_REG          9
 #define MB_SLAVE_GAP_MS     150  //结案到下一次发送的最小间隔
 #define MB_SLAVE_NUM        2   // 从机台数
 

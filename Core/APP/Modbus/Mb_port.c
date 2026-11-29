@@ -54,12 +54,12 @@ int Modbus_UART_send(mb_port_t port, const uint8_t *buf, uint8_t len)
     {
     case MB_PORT_RS485:
         // rs485_set_de(true);      /* DE 有效：发送态 */
-        HAL_UART_Transmit_IT(&huart2, (uint8_t *)buf, len);
+        (void)HAL_UART_Transmit_IT(&huart2, (uint8_t *)buf, len);
         // rs485_set_de(false);     /* 返回时 TC 已置位，末字节已移出，可安全切换 */
         return 0;
 
     case MB_PORT_PC:
-        HAL_UART_Transmit_IT(&huart1, (uint8_t *)buf, len);
+        (void)HAL_UART_Transmit_IT(&huart1, (uint8_t *)buf, len);
         return 0;
 
     default:
